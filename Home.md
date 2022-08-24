@@ -8,8 +8,8 @@ Using `npm run static`, then open your browser and go to `http://localhost:{port
 
 ## The backend
 
-Using `npm run serve:start` to start the production back end server.
-Using `npm run serve` to start the development back end server.
+Using `npm run start:serve` to start the production back end server.
+Using `npm run dev` to start the development back end server.
 You then can either use a REST client or the front end web interface.
 
 
