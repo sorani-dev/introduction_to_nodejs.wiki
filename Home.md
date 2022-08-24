@@ -17,3 +17,6 @@ You then can either use a REST client or the front end web interface.
 
 Go into the `my-cli` directory. Using `npm run start`, you can start to use the cli interface.
 
+More on the CLI
+
+
