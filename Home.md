@@ -4,7 +4,7 @@ This is a three part app.
 
 ## The front end interface 
 
-Using `npm run static`, then open your browser and go to `http://localhost:{port_number}` where `port_number` is shown in the client console.
+Using `npm start`, then open your browser and go to `http://localhost:{port_number}` where `port_number` is shown in the client console.
 
 ## The backend
 
